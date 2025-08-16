@@ -1,0 +1,7 @@
+/home/joakden/miniconda3/lib/python3.13/site-packages/MDAnalysis/coordinates/DCD.py:165: DeprecationWarning: DCDReader currently makes independent timesteps by copying self.ts while other readers update self.ts inplace. This behavior will be changed in 3.0 to be the same as other readers. Read more at https://github.com/MDAnalysis/mdanalysis/issues/3889 to learn if this change in behavior might affect you.
+  warnings.warn("DCDReader currently makes independent timesteps"
+Traceback (most recent call last):
+  File "/data/joakden/module/bdhbond.py", line 45, in <module>
+    for i in range(len(count_at)):
+                       ^^^^^^^^
+NameError: name 'count_at' is not defined
